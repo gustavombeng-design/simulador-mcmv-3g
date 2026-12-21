@@ -4,7 +4,7 @@
 import { faixaDaRenda, idadeDe, MODALIDADES, obraMaxima, PARAMETROS_PADRAO, simularImovel, simularParcela } from './calc.js'
 
 const FUNCAO = 'https://fzjoxepsmiwogqxnetfd.supabase.co/functions/v1/simulador'
-const WHATS_3G = '5538999502685' // 3G Engenharia (Gustavo): casos fora do MCMV, como SBPE
+const WHATS_3G = '5538988652360' // WhatsApp da empresa 3G (38) 98865-2360: casos fora do MCMV, como SBPE (Gustavo, 21/12/2026)
 const WHATS_CREDITO = '553888247833' // Vera, aprovação de crédito (Gustavo, 16/12/2026: a 3G não é correspondente bancário)
 const VIDEO_CONSTRUCAO = 'https://www.instagram.com/share/O828ndEh6'
 const VIDEO_CASA_3G = 'https://www.instagram.com/share/QC8qT0KRV' // exemplo de casa construída pela 3G Engenharia // vídeo do Gustavo explicando o financiamento da construção
