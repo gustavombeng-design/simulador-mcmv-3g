@@ -45,6 +45,8 @@ Valores, faixas, textos e regras foram definidos por Gustavo Mendes Borges (3G E
 
 Trabalhe numa branch e abra um pull request para a `main`. O Gustavo aprova antes de entrar.
 
+Quem usa o Claude Code aqui tem uma trava em `.claude/`: ela barra comandos do Git que apagam ou sobrescrevem código (push forçado, `reset --hard`, `clean -f`). O `git push` normal passa. Precisa do Node instalado.
+
 ## Licença
 
 O código está sob a licença MIT (veja `LICENSE`). O nome, a logo e a marca 3G Engenharia & Imobiliária (`logo-3g.webp`, `icone-192.png`) **não** fazem parte da licença e não podem ser usados em outros projetos.
